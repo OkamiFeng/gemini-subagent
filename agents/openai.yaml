@@ -1,0 +1,7 @@
+interface:
+  display_name: "Gemini Subagent"
+  short_description: "Delegate explicit subtasks to Gemini CLI"
+  default_prompt: "Use $gemini-subagent to delegate a bounded subtask to Gemini CLI and integrate the result."
+
+policy:
+  allow_implicit_invocation: false
